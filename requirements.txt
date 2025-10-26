@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+celery[redis]
+google-api-python-client
+yt-dlp
+pandas
+requests
+rich
+pytz
